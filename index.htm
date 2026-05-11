@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family:'Lora', sans-serif;
+        background-color: #fafcfc;
+        color: #2c3e50;
+    }
+    header  h1 {
+font-family:'Dancing Script', cursive;
+font-size: 50px;
+color:white;
+    }
+
+    header {
+        background-color: #003566;
+        color: white;
+        padding: 25px;
+        text-align: center;
+    }
+    nav {
+        background-color: #001d3d;
+    }
+    nav ul { 
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+    }
+    nav li{ 
+        position: relative;
+    }
+    nav a {
+        display: block;
+        color: white;
+        text-decoration:none;
+        padding: 16px 24px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        background-color: #ffc300;
+        color: #001d3d;
+    }
+    .submenu{ 
+        display:  none;
+        position: absolute;
+        background-color: white;
+        min-width: 160px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+     }
+
+    .submenu a {
+        color: #001d3d;
+    }
+    li:hover .submenu{
+        display: block;
+    }
+    main{
+        padding: 50px;
+        text-align: center;
+    }
+    .tarjetas {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 25px;
+        margin-top: 40px;
+    }
+    .tarjeta {
+        background-color: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+    @media ( max-width: 700px) {
+        nav ul {
+            flex-direction: column;
+        }
+        .tarjetas {
+            grid-template-columns: 1fr;
+        }
+        .submenu {
+            position: static;
+        }
+    }
+</style>
+<body>
+    <header>
+        <h1>Feliz cumpleaños My Stay❤️</h1>
+        <p> Feliz cumpleañosss mi Amor ya tienes 17 Años
+            y pues como cada Año queria sorprenderte y ver esa sonrrisa que tanto me gusta 
+            decidi hacer algo un tanto diferente  este años jsjjsj Te Amo mucho espero te guste
+        </p>
+    </header>
+    <nav>
+        <ul>
+                    <li>
+<a href="#">Musica ▼</a>
+<div class="submenu">
+<a href="musica.html">Te dedico🫶</a>
+<a href="musica2.htm">Te pienso cuando suena❤️</a>
+<a href="musica3.html">Nosotros🫂</a>
+         <li>
+<a href="#">Cursos ▼</a>
+<div class="submenu">
+<a href="#">HTML5</a>
+<a href="#">CSS3</a>
+<a href="#">JavaScript</a>
+</div>
+</li>
+            <li>
+                <a href="#">Galeria</a> </li>
+              <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Bienvenido al sitio integrador</h2>
+        <p>
+            En esta pagina se combinan Varios tipos de menus aprendidos durante la practica.
+        </p>
+        <section class="tarjetas">
+            <div class="tarjeta">
+                <h3>🧑‍🎓 Estudiantes</h3>
+                <p>Gestion de participantes</p>
+            </div>
+            <div class="tarjeta">
+                <h3>📚cursos</h3>
+                <p>Listado de cursos disponible.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>📊Reportes</h3>
+                <p>Visualizacion de informes.</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
